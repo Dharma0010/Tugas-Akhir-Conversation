@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary & Backup files
+*.tmp
+*.bak
+*.bkp
+*.dtmp
+*.log
+~$*
+.$*
+
+# Build / Environment folders (sesuaikan jika ada kode/simulasi)
+build/
+target/
+__pycache__/
+.venv/
+node_modules/
